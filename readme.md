@@ -170,3 +170,7 @@ Add as a dependency alongside the plugins that require it:
   },
 }
 ```
+
+## License
+
+MIT.
